@@ -13,7 +13,7 @@ class Taimux < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/amagyar/taimux/releases/download/v0.1.0/taimux_0.1.0_darwin_amd64.tar.gz"
-      sha256 "990be27d1e1eefe7a2b9230e00faa647ad171eed5a8140a19dcba1f2aeef2c89"
+      sha256 "5c945fd6407df6555533f3a298370940a085d003db6d94cbfddc17467444abe6"
 
       define_method(:install) do
         bin.install "taimux"
@@ -21,7 +21,7 @@ class Taimux < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/amagyar/taimux/releases/download/v0.1.0/taimux_0.1.0_darwin_arm64.tar.gz"
-      sha256 "dd9900d97659b9a7b7cf621bb1620e1d32693900dce10ca9160aefc8cb965364"
+      sha256 "80fba13060864c3844dcb35ddd7a65e1d7486ecf07c714d9104e0ddfeeae3351"
 
       define_method(:install) do
         bin.install "taimux"
@@ -32,14 +32,14 @@ class Taimux < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/amagyar/taimux/releases/download/v0.1.0/taimux_0.1.0_linux_amd64.tar.gz"
-      sha256 "14441333b9ce12f64bd72c0885da0ebe9aa2a4b20b72afd8b29de97fa76a7f6c"
+      sha256 "f88ac460d922211e44d145d83504c621f74902485f39b2722ac3e1eb75633b8a"
       define_method(:install) do
         bin.install "taimux"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/amagyar/taimux/releases/download/v0.1.0/taimux_0.1.0_linux_arm64.tar.gz"
-      sha256 "6081fc04acb575b408db2ea08271128175c8e237470cc5bdf533dd199ae50b86"
+      sha256 "7a92ec8d83fa809f49a2f15fb25d873445c7d57f11d43e6b220a4b59a2fade38"
       define_method(:install) do
         bin.install "taimux"
       end
