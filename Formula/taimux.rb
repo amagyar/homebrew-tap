@@ -5,23 +5,23 @@
 class Taimux < Formula
   desc "Agent-ergonomic terminal multiplexer CLI and MCP server powered by tmux"
   homepage "https://github.com/amagyar/taimux"
-  version "0.2.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   depends_on "tmux"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/amagyar/taimux/releases/download/v0.2.0/taimux_0.2.0_darwin_amd64.tar.gz"
-      sha256 "6936a0a7ca2f801d078e9b72c3e7790c1e1989783170f5f1d9b293df66841511"
+      url "https://github.com/amagyar/taimux/releases/download/v0.2.1/taimux_0.2.1_darwin_amd64.tar.gz"
+      sha256 "60763ec42ebca9b54603b9c21b7d19c8c3ba9b359b6a1fcd9c9f1618eec0958c"
 
       define_method(:install) do
         bin.install "taimux"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/amagyar/taimux/releases/download/v0.2.0/taimux_0.2.0_darwin_arm64.tar.gz"
-      sha256 "5e550a3dbf9ee5831c55d172e72dcfefb6d69b6cc3c4f66748c0ae420451122d"
+      url "https://github.com/amagyar/taimux/releases/download/v0.2.1/taimux_0.2.1_darwin_arm64.tar.gz"
+      sha256 "ef9a20fdb8fbd0cfc8078e1bfe6e9c970f40eb9eb5c8493de05e401c4e1092df"
 
       define_method(:install) do
         bin.install "taimux"
@@ -31,15 +31,15 @@ class Taimux < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amagyar/taimux/releases/download/v0.2.0/taimux_0.2.0_linux_amd64.tar.gz"
-      sha256 "7337c20005276801b40f41af0eceed23b6d244f3016b7c13567f89964e7e70a0"
+      url "https://github.com/amagyar/taimux/releases/download/v0.2.1/taimux_0.2.1_linux_amd64.tar.gz"
+      sha256 "602f0537e4614ef3e53231976fd95d4568f034e6e19c916c7f49c8943f370615"
       define_method(:install) do
         bin.install "taimux"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amagyar/taimux/releases/download/v0.2.0/taimux_0.2.0_linux_arm64.tar.gz"
-      sha256 "4c89e3d184c90304eb61907a9c97ac8c4edd4212fa0964bd8e3cbde7fc102c80"
+      url "https://github.com/amagyar/taimux/releases/download/v0.2.1/taimux_0.2.1_linux_arm64.tar.gz"
+      sha256 "f0cea4a91b6bb9b46b4dea73ae396fa42ee519be704be6e7e000bd1396fc13ad"
       define_method(:install) do
         bin.install "taimux"
       end
